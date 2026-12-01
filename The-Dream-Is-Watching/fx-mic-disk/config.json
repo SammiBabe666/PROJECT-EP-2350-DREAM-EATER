@@ -1,5 +1,11 @@
 {
   "name": "THE DREAM IS WATCHING",
+  "samples": [
+    { "pos": 0, "file": "1.wav", "playmode": "startstop" },
+    { "pos": 1, "file": "2.wav", "playmode": "startstop" },
+    { "pos": 2, "file": "3.wav", "playmode": "oneshot" },
+    { "pos": 3, "file": "4.wav", "playmode": "hold" }
+  ],
   "presets": [
     {
       "pos": 0,

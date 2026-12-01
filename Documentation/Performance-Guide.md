@@ -45,5 +45,4 @@ Bending echoes and a long hall around a voice that's ever so slightly frequency-
 *Try:* end a set here: handle all the way up, shake, put the mic down and let it fade.
 
 ## Pairing with samples
-(once the approved samples are installed: see [Sample Inventory](Sample-Inventory.md))
 Samples run through the active FX, so switching FX while a loop plays transforms it. Start the Dream Pad or Distant Lullaby loop, then move through FX 1–4 as the dream changes.

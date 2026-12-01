@@ -12,6 +12,6 @@
 
 Each FX has a distinct job: **Pillow Talk** is the intimate everyday voice, **Lucid Echo** is space and rhythm, **Weightless** is pitch transformation, and **Sleep Paralysis** is dark atmosphere with a pulse.
 
-Samples (pending approval): Dream Pad · Music Box Fragment · Sleep Breath · Shimmer Swell. See [Sample Inventory](../../Documentation/Sample-Inventory.md).
+Samples (approved): Dream Pad · Music Box Fragment · Sleep Breath · Shimmer Swell. See [Sample Inventory](../../Documentation/Sample-Inventory.md).
 
 Full parameters: [Technical Specifications](../../Documentation/Technical-Specifications.md) · How to play: [Performance Guide](../../Documentation/Performance-Guide.md)

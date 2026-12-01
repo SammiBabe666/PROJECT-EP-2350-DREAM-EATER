@@ -12,6 +12,6 @@
 
 Each FX has a distinct job: **Memory Bloom** is distance and nostalgia, **Mirror Voice** is identity, **Melting Hours** is time, and **Wakeless** is total immersion.
 
-Samples (pending approval): Distant Lullaby · Melting Clock · Reversed Whisper · Wakeless Drone. See [Sample Inventory](../../Documentation/Sample-Inventory.md).
+Samples (approved): Distant Lullaby · Melting Clock · Reversed Whisper · Wakeless Drone. See [Sample Inventory](../../Documentation/Sample-Inventory.md).
 
 Full parameters: [Technical Specifications](../../Documentation/Technical-Specifications.md) · How to play: [Performance Guide](../../Documentation/Performance-Guide.md)

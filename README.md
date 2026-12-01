@@ -11,7 +11,7 @@ Dream pop, ethereal vocals, lucid dreaming, sleep paralysis, floating voices, sh
 
 The orange button's **no-effect position is CLEAN**, the completely unaffected mic signal. It's built into the hardware, so nothing can colour it.
 
-> **Sample status: pending approval.** The effects are finished and playable now. The four sample slots of each pack are waiting for Nola Drift's own sounds (see [Sample Inventory](Documentation/Sample-Inventory.md)). Until they're approved and installed, each pack loads with the EP-2350's internal sounds on the white button.
+Each pack also has **four original samples** on the white button, synthesized from scratch and approved by Nola Drift (see [Sample Inventory](Documentation/Sample-Inventory.md)).
 
 ---
 
@@ -41,7 +41,7 @@ The orange button's **no-effect position is CLEAN**, the completely unaffected m
 
 1. Remove the lower lid, connect USB-C, press the handle to power on. The **fx-mic disk** drive mounts.
 2. Back up what's on the drive.
-3. Copy **everything inside** `Lucid-Dreams/fx-mic-disk/` **or** `The-Dream-Is-Watching/fx-mic-disk/` to the root of the drive.
+3. Copy **all five files inside** `Lucid-Dreams/fx-mic-disk/` **or** `The-Dream-Is-Watching/fx-mic-disk/` to the root of the drive.
 4. **Eject.** The unit restarts with the pack.
 
 One pack fits at a time. Full steps, recovery and the sample-approval workflow: [Documentation/Installation.md](Documentation/Installation.md).
@@ -51,7 +51,7 @@ One pack fits at a time. Full steps, recovery and the sample-approval workflow: 
 - [Installation](Documentation/Installation.md)
 - [Performance Guide](Documentation/Performance-Guide.md): how to play each FX, handle and shake
 - [Technical Specifications](Documentation/Technical-Specifications.md): every parameter, signal flow, hardware limitations and compromises
-- [Sample Inventory](Documentation/Sample-Inventory.md): the eight sounds needed, and their approval status
+- [Sample Inventory](Documentation/Sample-Inventory.md): the eight samples and how they were made
 - Pack notes: [Lucid Dreams](Lucid-Dreams/Documentation/README.md) · [The Dream Is Watching](The-Dream-Is-Watching/Documentation/README.md)
 
 ## Compatibility
@@ -65,12 +65,13 @@ One pack fits at a time. Full steps, recovery and the sample-approval workflow: 
 ├── Lucid-Dreams/
 │   ├── fx-mic-disk/      ← copy these files to the device
 │   ├── FX/               one reference JSON per effect
-│   ├── Samples/          approved samples with descriptive names (pending)
+│   ├── Samples/          the same 4 samples with descriptive names
 │   └── Documentation/    pack notes
 ├── The-Dream-Is-Watching/  (same layout)
 ├── Documentation/
 └── tools/
     ├── validate.py         checks configs + samples against the EP-2350 spec
+    ├── generate_samples.py synthesizes the samples from scratch (deterministic)
     ├── install_samples.py  installs approved WAVs and adds the samples block
     └── export_fx.py        writes the per-FX reference JSONs
 ```

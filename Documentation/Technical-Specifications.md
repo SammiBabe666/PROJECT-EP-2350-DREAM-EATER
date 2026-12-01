@@ -35,7 +35,6 @@ From the official guide, teenage.engineering/guides/ep-2350:
 | Parallel wet/dry paths | `BUS` routing appears in the guide's example but isn't documented | Not used. Every chain is serial, with `dry-level` kept at 1.0 on DELAY/REVERB so the wet signal is added on top. |
 | Separate level for the HARMONY voice | HARMONY only exposes `dry-level` and `pitch` | Weightless and Mirror Voice balance the twin against the dry voice with `dry-level`. Exact loudness of the pitched voice must be confirmed on hardware (section 4). |
 | Distortion "softness" | DIST is the only saturator | Used only at low `amount` (1.2–1.5) and low `mix` (0.15–0.2), with its own lowpass at 0.55–0.6, as warm parallel saturation. |
-| Samples | Sounds are to come from Nola Drift | Configs ship **without** a `samples` block, so the unit uses its internal sounds until the approved WAVs are installed with `tools/install_samples.py`. |
 
 ## 3. Signal flow and full parameter sheet
 
@@ -158,9 +157,9 @@ The guide doesn't specify these. Values were picked to be safe under either read
 
 ## 6. Storage
 
-| Pack | Payload now (config only) | Budget for the 4 approved samples |
+| Pack | Payload (config + 4 WAVs) | Of about 1 MB |
 |---|---|---|
-| Lucid Dreams | about 3.7 KB | about 990 KB |
-| The Dream Is Watching | about 3.8 KB | about 990 KB |
+| Lucid Dreams | 883,812 bytes | 88% |
+| The Dream Is Watching | 863,687 bytes | 86% |
 
-990 KB is about 22 seconds of mono 16-bit audio at 22.05 kHz, or 15 seconds at 32 kHz. See the [Sample Inventory](Sample-Inventory.md) for a suggested split.
+All samples: mono, 16-bit PCM, 22.05 kHz, peaks at −3 to −4 dBFS, TPDF dither, no DC offset. Loops are crossfaded so they repeat without a click.
