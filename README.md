@@ -81,3 +81,7 @@ One pack fits at a time. Full steps, recovery and the sample-approval workflow: 
 More Nola Drift FX-MIC packs: [unofficial TE FX-MIC hub](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub) · Support: [buymeacoffee.com/sammibabe666](https://buymeacoffee.com/sammibabe666)
 
 Not affiliated with teenage engineering. Licensed as described in [LICENSE](LICENSE).
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
